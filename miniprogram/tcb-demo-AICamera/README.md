@@ -209,10 +209,10 @@ npm install
 
 这些函数大家可以结合**databaseGuide.js**文件和云开发技术文档关于数据库的内容来理解。
 
-- `onAdd`：在集合中新增记录的[Collection.add](https://developers.weixin.qq.com/miniprogram/dev/wxcloud/reference-client-api/database/collection.add.html)
-- `onQuery`：获取根据查询条件筛选后的集合数据[Query.get](https://developers.weixin.qq.com/miniprogram/dev/wxcloud/reference-client-api/database/collection.get.html)
-- `onCounterInc`、`onCounterDec`：更新集合记录的[Document.update](https://developers.weixin.qq.com/miniprogram/dev/wxcloud/reference-client-api/database/doc.update.html)
-- `onRemove`：删除集合记录的[Document.remove](https://developers.weixin.qq.com/miniprogram/dev/wxcloud/reference-client-api/database/doc.remove.html)
+- `onAdd`：在集合中新增记录的[Collection.add](https://developers.weixin.qq.com/miniprogram/dev/wxcloudservice/wxcloud/reference-sdk-api/database/collection/Collection.add.html)
+- `onQuery`：获取根据查询条件筛选后的集合数据[Query.get](https://developers.weixin.qq.com/miniprogram/dev/wxcloudservice/wxcloud/reference-sdk-api/database/collection/Collection.get.html)
+- `onCounterInc`、`onCounterDec`：更新集合记录的[Document.update](https://developers.weixin.qq.com/miniprogram/dev/wxcloudservice/wxcloud/reference-sdk-api/database/document/Document.update.html)
+- `onRemove`：删除集合记录的[Document.remove](https://developers.weixin.qq.com/miniprogram/dev/wxcloudservice/wxcloud/reference-sdk-api/database/document/Document.remove.html)
 
 >结合实战案例**通过查阅技术文档的方式**来理解函数的逻辑，这是学编程非常重要的学习方法。所有编程语言都会涉及到非常多的函数、模块、库等等，这些不是教材或者技术博文所能概括的，而技术文档相当于收录这些函数的词典，多翻阅技术文档有助于我们的技术进阶。
 
@@ -358,7 +358,7 @@ wx.cloud.uploadFile({
 ```
 这段代码主要是使用wx.cloud.uploadFile将本地资源上传到**云存储**空间。大家可以对照着这个函数的技术文档来深入理解。
 
-**技术文档：** [wx.cloud.uploadFile函数](https://developers.weixin.qq.com/miniprogram/dev/wxcloud/reference-client-api/storage/uploadFile.html)
+**技术文档：** [wx.cloud.uploadFile函数](https://developers.weixin.qq.com/miniprogram/dev/wxcloudservice/wxcloud/reference-sdk-api/storage/uploadFile/client.uploadFile.html)
 
 ## 调用AI分析与人脸检测云函数 ##
 使用微信开发者工具打开**pages/detect/index.js**，将下面的代码复制粘贴到第100行处，也就是粘贴到callFunction()函数的try{}内：
@@ -386,7 +386,7 @@ throw result;
 ```
 这段函数主要是调用tcbService-ai-detectFace云函数，大家也可以结合小程序调用云函数的技术文档来理解。
 
-**技术文档：** [调用云函数wx.cloud.callFunction](https://developers.weixin.qq.com/miniprogram/dev/wxcloud/reference-client-api/functions/callFunction.html)
+**技术文档：** [调用云函数wx.cloud.callFunction](https://developers.weixin.qq.com/miniprogram/dev/wxcloudservice/wxcloud/reference-sdk-api/functions/Cloud.callFunction.html)
 
 ## 滤镜处理 ##
 ### 怀旧风格滤镜 ###
@@ -515,7 +515,7 @@ await collection.add({
 ```
 这段代码是将照片的fileID、创建时间保存到pictures集合之中，主要用到的是给云数据库指定结合新增记录的知识。
 
-**技术文档：** [Collection.add](https://developers.weixin.qq.com/miniprogram/dev/wxcloud/reference-client-api/database/collection.add.html)
+**技术文档：** [Collection.add](https://developers.weixin.qq.com/miniprogram/dev/wxcloudservice/wxcloud/reference-sdk-api/database/collection/Collection.add.html)
 
 ## 获取图片列表 ##
 使用微信开发者工具打开**pages/history/index.js**将下面代码粘贴到第19行处。
@@ -534,6 +534,6 @@ let { data } = await collection
 ```
 这段代码的意思是根据照片的创建时间进行降序排序，选前20张。这里用到的是云数据库的排序与筛选知识。
 
-**云数据库的排序：** [Collection.orderBy / Query.orderBy](https://developers.weixin.qq.com/miniprogram/dev/wxcloud/reference-client-api/database/collection.orderBy.html)
+**云数据库的排序：** [Collection.orderBy / Query.orderBy](https://developers.weixin.qq.com/miniprogram/dev/wxcloudservice/wxcloud/reference-sdk-api/database/collection/Collection.orderBy.html)
 
-**云数据库的筛选：** [Collection.get / Query.get](https://developers.weixin.qq.com/miniprogram/dev/wxcloud/reference-client-api/database/collection.orderBy.html)
+**云数据库的筛选：** [Collection.get / Query.get](https://developers.weixin.qq.com/miniprogram/dev/wxcloudservice/wxcloud/reference-sdk-api/database/collection/Collection.get.html)
