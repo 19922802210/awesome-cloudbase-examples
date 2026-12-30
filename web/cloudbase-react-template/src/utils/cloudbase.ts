@@ -32,7 +32,7 @@ export const init = (config: { env?: string; timeout?: number; accessKey?: strin
  */
 export const app = init();
 
-window.app = app
+(window as Window & { app?: typeof app }).app = app;
 
 /**
  * 获取 auth 实例
