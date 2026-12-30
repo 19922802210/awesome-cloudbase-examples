@@ -169,7 +169,7 @@ CLOUDBASE_APIKEY=your-api-key
 | 配置项                    | 说明                                            | 默认值        |
 | ------------------------- | ----------------------------------------------- | ------------- |
 | `name`                    | Bot 名称                                        | 云开发 Agent  |
-| `model`                   | 模型标识                                        | deepseek-v3.2 |
+| `model`                   | 模型标识                                        | deepseek-v4.1-flash-1214 |
 | `baseURL`                 | 大模型请求地址（支持 `{{envId}}` 模板变量）     | -             |
 | `agentSetting`            | 人设和回复约束（支持 `{{README.md}}` 模板变量） | -             |
 | `introduction`            | 描述                                            | -             |

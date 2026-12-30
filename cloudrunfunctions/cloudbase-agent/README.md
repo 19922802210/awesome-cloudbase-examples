@@ -51,12 +51,13 @@ $ tree -L 3
 在 `bot-config.yaml` 文件中设置 `agent` 能力，其中 `baseURL` 字段可以参考一下内容
 
 ```sh
-# 混元-exp
-baseURL: https://{{envId}}.api.tcloudbasegateway.com/v1/ai/hunyuan-exp
-
-# DeepSeek 模型
-baseURL: https://{{envId}}.api.tcloudbasegateway.com/v1/ai/deepseek
+# 云开发内置模型统一使用 cloudbase 分组，model 填模型 ID（如 deepseek-v4.1-flash-1214、hy4-flash）
+# CloudBase built-in models all use the cloudbase group; set `model` to a model ID (e.g. deepseek-v4.1-flash-1214, hy4-flash)
+baseURL: https://{{envId}}.api.tcloudbasegateway.com/v1/ai/cloudbase
 ```
+
+可用模型见[可用模型列表](https://docs.cloudbase.net/ai/available-models)，已下线模型见[已下线模型列表](https://docs.cloudbase.net/ai/deprecated-models)。
+See [available models](https://docs.cloudbase.net/ai/available-models) and [retired models](https://docs.cloudbase.net/ai/deprecated-models).
 
 ## 项目启动
 
