@@ -1,3 +1,5 @@
+中文 | [English](./README.en.md)
+
 # Agent UI 小程序示例
 
 基于云开发 AI 能力的智能对话组件 `agent-ui` 的小程序示例。组件既可以对接云开发 Agent（智能体），也可以直接调用云开发大模型，组件源码位于 `miniprogram/components/agent-ui`，可直接拷贝到已有小程序中使用。组件的独立仓库为 [TencentCloudBase/cloudbase-agent-ui](https://github.com/TencentCloudBase/cloudbase-agent-ui)。
