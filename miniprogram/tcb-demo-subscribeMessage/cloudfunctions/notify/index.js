@@ -5,7 +5,6 @@ cloud.init()
 
 // 云函数入口函数
 exports.main = async (event, context) => {
-  let data = async cloud.database.collection('users').get()
   return await cloud.openapi.subscribeMessage.send({
     touser: 'oQJnN4oFuvkONPEaRruUkoPaxhno', // 替换为用户的 OPEN ID，可以使用 cloud.database.collection 的方法查询出需要发送提醒的用户。
     page: 'pages/userConsole/userConsole', // 替换为点开提醒卡片时对应的路径
