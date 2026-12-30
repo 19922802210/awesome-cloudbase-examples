@@ -38,4 +38,4 @@ ENV NODE_ENV=production
 EXPOSE 9000
 
 # 启动命令：请根据你的入口文件调整路径与参数
-CMD ["node", "dist/cjs/index.js"]
+CMD ["node", "dist/index.js"]
