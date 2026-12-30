@@ -45,7 +45,7 @@ wechat-notify
 
 如需处理更多场景（被动回复用户消息、消息排重等），请参考微信官方文档：
 
-> 📖 [接收普通消息](https://developers.weixin.qq.com/doc/service/guide/product/message/Receiving_standard_messages.html) · [被动回复用户消息](https://developers.weixin.qq.com/doc/offiaccount/Message_Management/Passive_user_reply_message.html)
+> 📖 [接收普通消息](https://developers.weixin.qq.com/doc/service/guide/product/message/Receiving_standard_messages.html) · [被动回复用户消息](https://developers.weixin.qq.com/doc/service/guide/product/message/Passive_user_reply_message.html)
 
 ## 本地开发
 

@@ -172,5 +172,5 @@ const openid = req.headers['x-wx-openid']
 ## 相关文档
 
 - [wx.cloud.callContainer 文档](https://developers.weixin.qq.com/miniprogram/dev/wxcloudservice/wxcloud/reference-sdk-api/container/Cloud.callContainer.html)
-- [CloudBase 云托管文档](https://docs.cloudbase.net/run/intro.html)
+- [CloudBase 云托管文档](https://docs.cloudbase.net/run/introduction)
 - [微信支付 API v3](https://pay.weixin.qq.com/wiki/doc/apiv3/index.shtml)
