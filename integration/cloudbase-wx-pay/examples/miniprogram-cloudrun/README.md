@@ -1,3 +1,5 @@
+中文 | [English](./README.en.md)
+
 # 微信小程序支付示例（云托管 callContainer 版）
 
 基于 **wx.cloud.callContainer** 调用 CloudBase 云托管（Cloud Run）pay-common 后端的微信小程序支付模板。

@@ -1,3 +1,5 @@
+中文 | [English](./README.en.md)
+
 # 小程序用户管理 DEMO
 
 基于小程序云开发的用户登陆注册 DEMO

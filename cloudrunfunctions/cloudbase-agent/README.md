@@ -1,3 +1,5 @@
+中文 | [English](./README.en.md)
+
 # 基于云托管的 Agent 项目
 
 本示例项目为云开发Agent项目示例，包括云函数部分。是文档 [云开发 Agent](https://docs.cloudbase.net/ai/cbrf-agent/intro) 的一个示例项目。

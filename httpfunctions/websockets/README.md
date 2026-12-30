@@ -1,3 +1,5 @@
+中文 | [English](./README.en.md)
+
 # WebSocket 示例
 
 这是一个简单的 WebSocket 服务端和客户端示例，演示了如何使用 Node.js 和 WebSocket 技术实现实时通信。

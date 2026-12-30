@@ -1,3 +1,5 @@
+中文 | [English](./README.en.md)
+
 # CloudBase Multiplayer
 
 [CloudBase PostgreSQL 实时推送（Realtime）](https://docs.cloudbase.net/database/postgresql/realtime) 的开源多人协作示例。同时打开多个浏览器标签页，即可实时看到其他访客的光标、在线头像、共享聊天室、飘屏表情与实时心跳延迟。

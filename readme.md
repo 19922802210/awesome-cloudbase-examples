@@ -1,3 +1,5 @@
+中文 | [English](./readme.en.md)
+
 ![awesome-cloudbase-examples](https://socialify.git.ci/TencentCloudBase/awsome-cloudbase-examples/image?font=Inter&forks=1&owner=1&pattern=Circuit+Board&stargazers=1)
 
 # Awesome CloudBase Examples
