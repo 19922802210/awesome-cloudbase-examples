@@ -1,3 +1,5 @@
+中文 | [English](./README.en.md)
+
 # RssHub
 练手小程序，一个类似同事、脉脉的小程序。
 
