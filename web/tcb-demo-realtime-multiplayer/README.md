@@ -58,7 +58,7 @@
 
 ## 快速开始
 
-1. 准备一个已开通 **PostgreSQL** 的腾讯云开发环境，安装并登录 [CloudBase CLI](https://docs.cloudbase.net/cli-v1/intro)（`npm i -g @cloudbase/cli && tcb login`），在项目目录下通过 CLI 直接开启 Realtime 并应用版本化数据库迁移（无需手动在控制台粘贴 SQL）：
+1. 准备一个已开通 **PostgreSQL** 的腾讯云开发环境，安装并登录 [CloudBase CLI](https://docs.cloudbase.net/cli-v1/install)（`npm i -g @cloudbase/cli && tcb login`），在项目目录下通过 CLI 直接开启 Realtime 并应用版本化数据库迁移（无需手动在控制台粘贴 SQL）：
 
    ```bash
    # ① 若尚未开启 Realtime，先一键开通
