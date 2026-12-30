@@ -185,6 +185,14 @@ Page({
 		});
 	},
 
+	// 空状态「搜索航班」按钮：跳转到航班搜索页（tabBar 页面需用 switchTab）
+	// Empty-state "search flights" button: open the flight search tab
+	goToSearch() {
+		wx.switchTab({
+			url: '/pages/flight-comparison/flight-comparison',
+		});
+	},
+
 	// 下拉刷新
 	onPullDownRefresh() {
 		this.loadBookings().then(() => {
