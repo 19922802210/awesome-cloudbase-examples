@@ -280,6 +280,21 @@ Page({
   },
 
   /**
+   * 错误状态「返回订单列表」按钮：有上一页时返回，否则打开订单列表
+   * Error-state "back to order list" button: go back, or open the order list
+   * when there is no previous page (e.g. opened directly)
+   */
+  navigateBack: function () {
+    wx.navigateBack({
+      fail: () => {
+        wx.redirectTo({
+          url: '/pages/order/list/index'
+        });
+      }
+    });
+  },
+
+  /**
    * 下拉刷新
    */
   onPullDownRefresh: function () {
