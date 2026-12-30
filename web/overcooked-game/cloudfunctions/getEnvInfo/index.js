@@ -7,7 +7,7 @@ exports.main = async (event, context) => {
     // env	string	否	TCB 环境 ID。如果 SDK 运行在 TCB云函数 环境下，默认使用函数所在环境的环境ID，运行在其他环境缺省该参数则会使用默认境
     const app = cloudbase.init({});
     // 获取环境ID
-    const envId = tcb.SYMBOL_CURRENT_ENV
+    const envId = cloudbase.getCloudbaseContext(context).TCB_ENV
     // 可扩展更多环境信息
     return {
       success: true,
