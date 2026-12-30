@@ -85,7 +85,8 @@ export const checkLogin = async () => {
  * 退出登录
  */
 export const logout = async () => {
-  const { error } = await auth.signOut();
+  // js-sdk 类型声明里 signOut 的返回值是 void | { redirect_uri?: string }，与文档和实际返回的 { data, error } 不一致
+  const { error } = (await auth.signOut()) as { error?: Error | null };
   if (error) {
     console.error("退出登录失败:", error.message);
     throw error;
