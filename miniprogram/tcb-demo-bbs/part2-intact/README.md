@@ -8,8 +8,9 @@
 
 ### 下载或clone代码包
 ```javascript
-git clone https://github.com/TencentCloudBase/tcb-demo-bbs.git
+git clone https://github.com/TencentCloudBase/awesome-cloudbase-examples.git
 ```
+代码位于仓库的 `miniprogram/tcb-demo-bbs` 目录。
 
 ## 体验
 点击小程序开发IDE中的“预览”，用微信扫一扫即可体验.

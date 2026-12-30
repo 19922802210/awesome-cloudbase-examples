@@ -6,11 +6,11 @@
 
 # 资料下载
 ### 课程教材
-https://github.com/TencentCloudBase/tcb-demo-hole
+[树洞 - 教材.pdf](../%E6%A0%91%E6%B4%9E%20-%20%E6%95%99%E6%9D%90.pdf)
 
 ### 课程初始源码
 
-https://github.com/TencentCloudBase/tcb-demo-hole/tree/master/init
+[tcb-demo-hole/init](./)
 
 # 联系我们
 更多云开发使用技巧及Serverless行业动态，扫码关注我们~

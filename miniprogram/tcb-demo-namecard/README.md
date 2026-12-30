@@ -7,7 +7,7 @@
 
 # 资料下载
 ### 课程教材PDF下载
-https://github.com/TencentCloudBase/cloudbase-examples/blob/master/miniprogram/tcb-demo-foodmap/%E7%BE%8E%E9%A3%9F%E5%9C%B0%E5%9B%BE%20-%20%E6%95%99%E6%9D%90.pdf
+[AI智能名片识别小程序 - 教程.pdf](./AI%E6%99%BA%E8%83%BD%E5%90%8D%E7%89%87%E8%AF%86%E5%88%AB%E5%B0%8F%E7%A8%8B%E5%BA%8F%20-%20%E6%95%99%E7%A8%8B.pdf)
 
 ![](https://puui.qpic.cn/vupload/0/20190612_1560307562567_qgo8u0hxbz.png/0)
 ![](https://puui.qpic.cn/vupload/0/20190612_1560307719158_s3uzf3ro93c.png/0)
@@ -16,11 +16,11 @@ https://github.com/TencentCloudBase/cloudbase-examples/blob/master/miniprogram/t
 
 ### 课程初始源码
 
-https://github.com/TencentCloudBase/tcb-demo-namecard/tree/master/init
+[tcb-demo-namecard/init](./init)
 
 ### 课程完整源码
 
-https://github.com/TencentCloudBase/tcb-demo-namecard/tree/master/intact
+[tcb-demo-namecard/intact](./intact)
 
 # 联系我们
 更多云开发使用技巧及Serverless行业动态，扫码关注我们~

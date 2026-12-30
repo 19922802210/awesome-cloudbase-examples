@@ -54,7 +54,7 @@ git clone https://github.com/TencentCloudBase/tcb-demo-user.git
 
 云函数的相关配置，请参考 `cloud/functions下/**/config` 目录下的 `example.js`，建立 `index.js` 文件写相关配置配置详见 `example`。
 
-本demo中，自定义登录态的有效时间是在 `loginRegister` 函数中的配置中的有效时间结合微信的 `session_key` 有效时间的，数据库存放当前的 `session` 最长有效时间（相应的可在 `loginRegister` 相应的 `config.js` 中进行配置）、客户端也在`onLoad` 中检测 `session` 是否有效。[文档参考](https://developers.weixin.qq.com/miniprogram/dev/api/api-login.html)
+本demo中，自定义登录态的有效时间是在 `loginRegister` 函数中的配置中的有效时间结合微信的 `session_key` 有效时间的，数据库存放当前的 `session` 最长有效时间（相应的可在 `loginRegister` 相应的 `config.js` 中进行配置）、客户端也在`onLoad` 中检测 `session` 是否有效。[文档参考](https://developers.weixin.qq.com/miniprogram/dev/framework/open-ability/login.html)
 
 ### 安装依赖及上传云函数
 使用 `npm i --production` 给 `loginRegister` 和 `verifyIdentity` 安装依赖，完成后在开发 `IDE` 里将两个云函数上传。
