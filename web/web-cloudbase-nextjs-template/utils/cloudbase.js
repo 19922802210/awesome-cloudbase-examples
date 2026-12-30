@@ -10,7 +10,8 @@ export const init = (config = {}) => {
   });
 };
 
-export const app = init();
+// SSG 预渲染在 Node 中执行，@cloudbase/js-sdk 初始化依赖 window，只在浏览器中初始化
+export const app = typeof window !== 'undefined' ? init() : null;
 
 export const checkEnvironment = () => {
   if (!isValidEnvId) {
