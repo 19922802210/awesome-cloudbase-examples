@@ -35,8 +35,8 @@ Page({
   chatMode: "model", // bot 表示使用agent，model 表示使用大模型
   showBotAvatar: true, // 是否在对话框左侧显示头像
   modelConfig: {
-    modelProvider: "hunyuan-open", // 大模型服务厂商
-    quickResponseModel: "hunyuan-lite", //大模型名称
+    modelProvider: "cloudbase", // 大模型分组，固定为 cloudbase
+    quickResponseModel: "hy4-flash", // 混元模型 ID，也可填 hy4
     logo: "", // model 头像
     welcomeMsg: "欢迎语", // model 欢迎语
   },
@@ -45,8 +45,8 @@ Page({
   chatMode: "model", // bot 表示使用agent，model 表示使用大模型
   showBotAvatar: true, // 是否在对话框左侧显示头像
   modelConfig: {
-    modelProvider: "deepseek", // 大模型服务厂商
-    quickResponseModel: "deepseek-v3", //大模型名称
+    modelProvider: "cloudbase", // 大模型分组，固定为 cloudbase
+    quickResponseModel: "deepseek-v4.1-flash-1214", // DeepSeek 模型 ID
     logo: "", // model 头像
     welcomeMsg: "欢迎语", // model 欢迎语
   },
@@ -66,12 +66,12 @@ Page({
       {
         name: "modelConfig.modelProvider",
         type: "string",
-        desc: "大模型服务商，当 chatMode = 'model' 时，必填，值为 'hunyuan-open' | 'deepseek'",
+        desc: "大模型分组，当 chatMode = 'model' 时，必填，值为 'cloudbase'（云开发平台内置模型统一分组，需基础库 3.15.1 及以上）",
       },
       {
         name: "modelConfig.quickResponseModel",
         type: "string",
-        desc: "具体使用的模型，当 chatMode = 'model' 时，必填。与 modelConfig.modelProvider 组合使用，可选的组合 [{modelProvider:'hunyuan-open',quickResponseModel:'hunyuan-lite'},{modelProvider:'hunyuan-exp',quickResponseModel:'hunyuan-lite'},{modelProvider:'deepseek',quickResponseModel:'deepseek-r1'},{modelProvider:'deepseek',quickResponseModel:'deepseek-v3'},{modelProvider:'hunyuan-open',quickResponseModel:'hunyuan-vision'}]",
+        desc: "具体使用的模型 ID，当 chatMode = 'model' 时，必填，如 'hy4-flash'、'hy4'、'deepseek-v4.1-flash-1214'。模型需先在云开发控制台「AI → 生文模型」中启用，可用模型以控制台为准",
       },
       {
         name: "modelConfig.logo",
@@ -117,8 +117,8 @@ Page({
     allowPullRefresh: true // 允许下拉刷新
   },
   modelConfig: {
-    modelProvider: "hunyuan-open", // 大模型服务厂商
-    quickResponseModel: "hunyuan-lite", // 大模型名称
+    modelProvider: "cloudbase", // 大模型分组，固定为 cloudbase
+    quickResponseModel: "hy4-flash", // 模型 ID
     logo: "", // model 头像
     welcomeMsg: "欢迎语", // model 欢迎语
   },
