@@ -70,10 +70,10 @@ if (loginState && loginState.isLoggedIn) {
 3. 生成小程序页面的时候，必须包含页面的配置文件例如index.json等，要符合规范，避免编译出错
 4. 小程序 wx.cloud 的时候，需要指定环境 Id，环境 id 可以通过 getEnvInfo 工具来查询
 5. 生成小程序代码的时候，如果需要用到素材图片，比如 tabbar 的 iconPath 等地方，可以从 unsplash 通过 url 来下载，可以参考工作流程中的下载远程资源流程，在生成小程序代码的时候，如果用到了iconPath 这些，必须同时帮用户下载图标，避免构建报错
-6. 小程序中基础库 3.7.1版本以上已经支持直接调用大模型
+6. 小程序中基础库 3.15.1 及以上版本已经支持直接调用大模型
 ```js
 // 创建模型实例，这里我们使用 DeepSeek 大模型
-const model = wx.cloud.extend.AI.createModel("deepseek");
+const model = wx.cloud.extend.AI.createModel("cloudbase"); // 模型分组固定为 cloudbase / The model group is always "cloudbase"
 
 // 我们先设定好 AI 的系统提示词，这里以七言绝句生成为例
 const systemPrompt =
@@ -85,7 +85,7 @@ const userInput = "帮我写一首赞美玉龙雪山的诗";
 // 将系统提示词和用户输入，传入大模型
 const res = await model.streamText({
   data: {
-    model: "deepseek-v3", // 指定具体的模型
+    model: "deepseek-v4.1-flash-1214", // 指定具体的模型
     messages: [
       { role: "system", content: systemPrompt },
       { role: "user", content: userInput },
