@@ -13,8 +13,8 @@ Page({
       allowPullRefresh: true // 允许下拉刷新
     },
     modelConfig: {
-      modelProvider: "hunyuan-open", // 大模型服务厂商
-      quickResponseModel: "hunyuan-lite", // 快速响应模型 （混元 turbo, gpt4 turbo版，deepseek v3等）
+      modelProvider: "cloudbase", // 大模型分组，云开发平台内置模型统一使用 cloudbase（需基础库 3.15.1 及以上）
+      quickResponseModel: "hy4-flash", // 模型 ID，如 hy4-flash、hy4、deepseek-v4.1-flash-1214，可用模型以云开发控制台为准
       logo: "", // model 头像
       welcomeMsg: "欢迎语", // model 欢迎语
     },
