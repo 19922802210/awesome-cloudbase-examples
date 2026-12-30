@@ -106,7 +106,7 @@ Page({
     "agent-ui":"/components/agent-ui/index"
   },
 }`,
-      `&lt;agent-ui agentConfig="{{agentConfig}}" showBotAvatar="{{showBotAvatar}}" chatMode="{{chatMode}}" modelConfig="{{modelConfig}}""&gt;&lt;/agent-ui&gt;`,
+      `&lt;agent-ui agentConfig="{{agentConfig}}" showBotAvatar="{{showBotAvatar}}" chatMode="{{chatMode}}" modelConfig="{{modelConfig}}"&gt;&lt;/agent-ui&gt;`,
       `data: {
   chatMode: "bot", // bot 表示使用agent，model 表示使用大模型
   showBotAvatar: true, // 是否在对话框左侧显示头像
