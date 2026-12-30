@@ -228,7 +228,7 @@ PEM 私钥被 OpenSSL 拒绝解码。通常为集成中心表单中粘贴时缺�
 | JSAPI 下单（小程序/公众号支付） | https://pay.weixin.qq.com/doc/v3/merchant/4012791897 |
 | 支付回调协议 | https://pay.weixin.qq.com/doc/v3/merchant/4012791901 |
 | `wx.requestPayment` API | https://developers.weixin.qq.com/miniprogram/dev/api/payment/wx.requestPayment.html |
-| `wx.cloud.callHTTPFunction` | https://developers.weixin.qq.com/miniprogram/dev/wxcloud/reference-sdk-api/utils/Cloud.callHTTPFunction.html |
+| `wx.cloud.callHTTPFunction` | https://docs.cloudbase.net/cloud-function/function-calls/#%E5%B0%8F%E7%A8%8B%E5%BA%8F%E8%B0%83%E7%94%A8 |
 
 ---
 

@@ -15,7 +15,7 @@ const { success, fail } = require('../utils/response');
  * 创建自定义菜单（覆盖现有菜单）
  *
  * Body: { button: Array }
- * 菜单结构参考微信官方文档：https://developers.weixin.qq.com/doc/offiaccount/Custom_Menus/Creating_Custom-Defined_Menu.html
+ * 菜单结构参考微信官方文档：https://developers.weixin.qq.com/doc/service/api/custommenu/api_createcustommenu.html
  *
  * 示例：
  * {

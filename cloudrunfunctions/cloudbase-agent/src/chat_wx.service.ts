@@ -306,7 +306,7 @@ export class WxChatService {
 
     const info = {
       // 微信公众号/服务号消息类型
-      // https://developers.weixin.qq.com/doc/offiaccount/Message_Management/Receiving_standard_messages.html
+      // https://developers.weixin.qq.com/doc/service/guide/product/message/Receiving_standard_messages.html
       [TRIGGER_SRC_WX_SUBSCRIPTION]: {
         msgData: {
           ...msgData,
@@ -541,7 +541,7 @@ export class WxChatService {
     const triggerSrc = replyMsgData.triggerSrc
     switch (triggerSrc) {
       // 微信公众号
-      // https://developers.weixin.qq.com/doc/offiaccount/Message_Management/Receiving_standard_messages.html
+      // https://developers.weixin.qq.com/doc/service/guide/product/message/Receiving_standard_messages.html
       // 微信小程序客服消息
       // https://developers.weixin.qq.com/miniprogram/dev/framework/open-ability/customer-message/receive.html
       case TRIGGER_SRC_WX_SUBSCRIPTION:
