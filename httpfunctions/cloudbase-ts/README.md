@@ -1,3 +1,5 @@
+中文 | [English](./README.en.md)
+
 # Cloudbase Agent (TypeScript)
 
 基于 Express + AG-UI 协议的云开发智能体服务，支持对话、会话管理、语音转换、推荐问题等功能，支持双前缀路由挂载。
