@@ -32,22 +32,22 @@ describe('oauthController', () => {
         }
     });
 
-    it('getInfo 齐全→200 返回 appId', async () => {
+    it('getConfig 齐全→200 返回 appId', async () => {
         const ctrl = require('../controllers/oauthController');
         const { req, res } = mockReqRes();
-        await ctrl.getInfo(req, res);
+        await ctrl.getConfig(req, res);
         assert.strictEqual(res._status, 200);
         assert.strictEqual(res._body.code, 0);
         assert.strictEqual(res._body.data.appId, 'wx_test');
     });
 
-    it('getInfo 缺 APPID→fail', async () => {
+    it('getConfig 缺 APPID→fail', async () => {
         delete process.env.appId;
         try { delete require.cache[require.resolve('../controllers/oauthController')]; } catch {}
         try { delete require.cache[require.resolve('../config/config')]; } catch {}
         const ctrl = require('../controllers/oauthController');
         const { req, res } = mockReqRes();
-        await ctrl.getInfo(req, res);
+        await ctrl.getConfig(req, res);
         assert.strictEqual(res._body.code, -1);
     });
 
