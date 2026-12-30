@@ -119,7 +119,7 @@ export default function App() {
             <LatencyIndicator />
             <ThemeSwitcher />
             <a
-              href="https://github.com/TencentCloudBase/awesome-cloudbase-examples/tree/main/web/tcb-demo-realtime-multiplayer"
+              href="https://github.com/TencentCloudBase/awesome-cloudbase-examples/tree/master/web/tcb-demo-realtime-multiplayer"
               target="_blank"
               rel="noreferrer"
               title="View on GitHub (awesome-cloudbase-examples)"
