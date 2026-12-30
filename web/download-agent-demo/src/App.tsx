@@ -8,7 +8,7 @@ import * as wedaClient from "@cloudbase/weda-client";
 
 /**
  * ATTENTION：如果您需要使用更多的云开发或微搭服务，请参考如下文档，如果仅使用 Agent 则只需要配置 envId 即可
- * https://docs.cloudbase.net/lowcode/practices/weda-client#2-%E6%8E%A5%E5%85%A5%E5%BE%AE%E6%90%AD%E7%9A%84%E6%9C%8D%E5%8A%A1
+ * https://docs.cloudbase.net/lowcode/practices/platform-guide/weda-client#2-%E6%8E%A5%E5%85%A5%E5%BE%AE%E6%90%AD%E7%9A%84%E6%9C%8D%E5%8A%A1
 */
 wedaClient.app.init({
   /** 当前是否处于正式发布模式 */

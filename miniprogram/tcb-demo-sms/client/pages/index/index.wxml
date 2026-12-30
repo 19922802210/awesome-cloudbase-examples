@@ -25,6 +25,6 @@
 
   <view class="index-bd">
     <view class="index-desc">源码及教程：</view>
-    <view class="index-desc">https://github.com/TencentCloudBase/tcb-demo-sms</view>
+    <view class="index-desc">https://github.com/TencentCloudBase/awesome-cloudbase-examples/tree/master/miniprogram/tcb-demo-sms</view>
   </view>  
 </view>
