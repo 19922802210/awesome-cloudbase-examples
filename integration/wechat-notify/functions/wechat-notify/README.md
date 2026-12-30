@@ -1,3 +1,5 @@
+中文 | [English](./README.en.md)
+
 # wechat-notify
 
 微信回调接收云函数 — 仅打印 headers + body，方便观察集成中心推送的实际消息格式。
