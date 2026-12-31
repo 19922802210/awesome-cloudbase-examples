@@ -22,6 +22,7 @@
 3. **部署云函数**：`integration/cloudbase-virtualpay/functions/xpay-common/`，配置环境变量（见该函数 README）
 4. **修改本示例配置**：
    - `pages/pay/pay.js` → `PRODUCTS` 的 `id` / `price` 换成**你自己后台**的 `productId` 与价格（单位：分）。仓库里写的是作者联调用的 `goods_001~003`，不换会报 `PRODUCT_ID_NOT_PUBLISH`
+   - `project.config.json` → `appid` 换成**开通了虚拟支付的小程序 AppID**。仓库里是占位的 `touristappid`（游客 AppID），云函数按调用方小程序的 AppID 换 sessionKey、用你后台的 OfferID / AppKey 签名，用游客 AppID 无法完成支付
    - `app.js` → `globalData.envId`（云开发环境 ID）
    - `app.js` → `globalData.functionName`（云函数名：自建部署默认 `xpay-common`；走集成中心时填集成生成的函数名）
 

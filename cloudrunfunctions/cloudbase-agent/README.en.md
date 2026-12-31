@@ -154,7 +154,7 @@ Agent chat records are all stored in the `ai_bot_chat_history_5hobd2b` data mode
 Configuration field
 
 ```yaml
-searchEnable: true
+searchNetworkEnable: true
 ```
 
 Request
