@@ -45,14 +45,14 @@
 
 **`app.js`**：
 ```javascript
-const ENV_ID = 'your-env-id'         // 云开发环境 ID
+const ENV_ID = 'YOUR_ENV_ID'         // 云开发环境 ID
 const SERVICE_NAME = 'pay-common'     // 云托管服务名称
 ```
 
-**`project.config.json`**：
+**`project.config.json`**（把 `YOUR_ENV_ID`、`YOUR_APPID` 换成你自己的环境 ID 和小程序 AppID；`app.js` 检测到 `YOUR_ENV_ID` 未替换时会提示）：
 ```json
 {
-  "appid": "your-appid"
+  "appid": "YOUR_APPID"
 }
 ```
 

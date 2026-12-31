@@ -45,14 +45,14 @@ A WeChat mini program payment template that uses **wx.cloud.callContainer** to c
 
 **`app.js`**:
 ```javascript
-const ENV_ID = 'your-env-id'         // 云开发环境 ID
+const ENV_ID = 'YOUR_ENV_ID'         // 云开发环境 ID
 const SERVICE_NAME = 'pay-common'     // 云托管服务名称
 ```
 
-**`project.config.json`**:
+**`project.config.json`** (replace `YOUR_ENV_ID` and `YOUR_APPID` with your own environment ID and mini program AppID; `app.js` warns while `YOUR_ENV_ID` is still in place):
 ```json
 {
-  "appid": "your-appid"
+  "appid": "YOUR_APPID"
 }
 ```
 

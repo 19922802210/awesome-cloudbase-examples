@@ -154,7 +154,7 @@ Agent 对话记录统一保存在数据模型 `ai_bot_chat_history_5hobd2b` 中�
 配置字段
 
 ```yaml
-searchEnable: true
+searchNetworkEnable: true
 ```
 
 请求
